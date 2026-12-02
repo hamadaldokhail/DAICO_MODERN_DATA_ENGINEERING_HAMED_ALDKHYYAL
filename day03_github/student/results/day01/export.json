@@ -1,0 +1,15 @@
+{
+  "day": 1,
+  "files": [
+    "student/results/day01/day01_bronze_success.json",
+    "student/results/day01/day01_metrics.json",
+    "student/results/day01/runtime_preflight.json",
+    "student/results/day01/day01_bronze_jcacee7n/.masar-workspace.json",
+    "student/results/day01/day01_bronze_jcacee7n/reports/benchmark.json",
+    "student/results/day01/day01_bronze_jcacee7n/reports/bronze.json",
+    "student/results/day01/day01_bronze_jcacee7n/reports/cost_model_result.json",
+    "student/results/day01/day01_bronze_jcacee7n/reports/source_inspection.json"
+  ],
+  "notebook_action": "Also use File > Save a copy in GitHub to save your executed notebook.",
+  "scope": "SMALL_ACTUAL_RUN_ARTIFACTS"
+}
